@@ -1,4 +1,5 @@
 # AW2 Builds
 
 For developers:
-- [New Developer Setup]
+
+ - [New Developer Setup]
