@@ -1,5 +1,7 @@
 `chatr` is a command-line tool (written in Rust) that translates gw2 build template chat codes into custom website markup used by the Accessibility Wars Too site.
 
+chatr accesses the gw2 api, so internet access is required.
+
 ## Installation
 
 Download the latest version from [the releases page](https://github.com/accessibilitywars/chatr/releases) for windows, or [build it yourself with cargo](https://github.com/accessibilitywars/chatr#dev-setup-on-fresh-machine) on any platform.
