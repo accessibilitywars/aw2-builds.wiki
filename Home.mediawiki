@@ -1,11 +1,9 @@
-AW2 Builds
+= AW2 Builds =
 
-How to submit builds?
+== How to submit builds? ==
+* We're working on building a system to submit builds for review/publishing.
+* For now, either open a change request on github (either from a fork pull request or branch merge request) with the new/changed files, or simply share build information with berdandy#4306 on discord, and they'll get it sorted eventually.
 
-- We're working on building a system to submit builds for review/publishing.
+== For developers ==
 
-- For now, either open a change request on github (either from a fork pull request or branch merge request) with the new/changed files, or simply share build information with berdandy#4306 on discord, and they'll get it sorted eventually.
-
-For developers:
-
-- [[New Developer Setup]]
+* [[New Developer Setup]]
