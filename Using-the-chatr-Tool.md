@@ -11,4 +11,5 @@ Run it on commandline with a chat code, as follows
 > chatr "[&DQMGKiYaHT4oAQAAkwEAAI4BAAAiAQAAiQEAAAAAAAAAAAAAAAAAAAAAAAA=]"
   
 _Note that chat codes must be quoted on command-line because of the special characters_
+
 Paste the output into a build. Build examples can be seen in the `docs/_posts` directory of this repository.
