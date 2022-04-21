@@ -7,4 +7,4 @@ The post's filename matters. Note that if you date the build file in the future,
 ```
 <span data-aw2-key="F5" data-aw2-skill="42944"></span>
 ```
-* You need to enter the key that  is present in the [default keyboard-layout for gw2](https://wiki.guildwars2.com/wiki/Options#Control_Options) and the API key of the skill (Can be found using the [tool by berdandy](https://github.com/berdandy/gw2search) using the `-s` option).
+* You need to enter the key that  is present in the [default keyboard-layout for gw2](https://wiki.guildwars2.com/wiki/Options#Control_Options) and the API key of the skill (ID can be found on the gw2 wiki, or by using the [tool by berdandy](https://github.com/berdandy/gw2search) using the `-s` option).
