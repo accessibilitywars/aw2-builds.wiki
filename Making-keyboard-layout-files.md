@@ -1,3 +1,5 @@
+_!! THIS IS AN UPCOMING FEATURE !!_
+
 ## Preparation
 1. copy `docs\assets\js\keyboard-layout-template.js` and rename it to the layout e.g. `docs\assets\js\keyboard-layout-de.js`
 2. adjust the key of line 4 of the new file `window.aw2KeyboardLayouts.us = {`. replace 'us' with a code that is not yet used.
