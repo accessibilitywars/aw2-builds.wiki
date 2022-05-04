@@ -16,6 +16,6 @@ Paste the output into a build. Build examples can be seen in the `docs/_posts` d
 
 ---
 
-_Bonus for old school vim nerds, issuing the following command will conveniently insert the markup directly into the file:_
+_Bonus for old school vim nerds, issuing the following command will conveniently insert the markup directly into the file (assuming chatr is in your PATH):_
 
 `:read! chatr '[&DQMGKiYaHT4oAQAAkwEAAI4BAAAiAQAAiQEAAAAAAAAAAAAAAAAAAAAAAAA=]'`
