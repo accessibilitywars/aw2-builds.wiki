@@ -14,7 +14,6 @@ _Note that chat codes must be quoted on command-line because of the special char
 
 Paste the output into a build. Build examples can be seen in the `docs/_posts` directory of this repository.
 
-_Bonus for old school nerds_:
-For vim users, issuing the following command will insert the markup directly into the file:
+_Bonus for old school vim nerds, issuing the following command will conveniently insert the markup directly into the file:_
 
 `:read! chatr '[&DQMGKiYaHT4oAQAAkwEAAI4BAAAiAQAAiQEAAAAAAAAAAAAAAAAAAAAAAAA=]'`
