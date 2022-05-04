@@ -8,7 +8,7 @@ Download the latest version from [the releases page](https://github.com/accessib
 
 Run it on commandline with a chat code, as follows
 
-> chatr "[&DQMGKiYaHT4oAQAAkwEAAI4BAAAiAQAAiQEAAAAAAAAAAAAAAAAAAAAAAAA=]"
+`c:\whatever> chatr "[&DQMGKiYaHT4oAQAAkwEAAI4BAAAiAQAAiQEAAAAAAAAAAAAAAAAAAAAAAAA=]"`
   
 _Note that chat codes must be quoted on command-line because of the special characters_
 
