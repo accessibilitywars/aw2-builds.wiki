@@ -1,7 +1,7 @@
 # Tools
 - Install jekyll using the [Jekyll Quickstart Guide](https://jekyllrb.com/docs/)
 - Install nodejs. The [LTS Version](https://nodejs.org/en/download/) is recommended.
-- (optional, but recommended) Download [chatr](https://github.com/accessibilitywars/chatr/releases). This command line tool converts a gw2 build template chat code into the required markup for the Accessibility Wars Too site.
+- (optional, but recommended) Download [chatr](https://github.com/berdandy/chatr/releases). This command line tool converts a gw2 build template chat code into the required markup for the Accessibility Wars Too site.
 - (optional, but recommended) Install npm dependencies: For this simply run `npm install` in the `aw2-builds/docs` directory. 
 
 # Getting the source
