@@ -4,7 +4,7 @@ chatr accesses the gw2 api, so internet access is required.
 
 ## Installation
 
-Download the latest version from [the releases page](https://github.com/accessibilitywars/chatr/releases) for windows, or [build it yourself with cargo](https://github.com/accessibilitywars/chatr#dev-setup-on-fresh-machine) on any platform.
+Download the latest version from [the releases page](https://github.com/berdandy/chatr/releases) for windows, or [build it yourself with cargo](https://github.com/berdandy/chatr#dev-setup-on-fresh-machine) on any platform.
 
 Run it on commandline with a chat code, as follows
 
